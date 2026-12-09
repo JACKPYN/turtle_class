@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>1차시 · 네온 소용돌이 | 터틀 스튜디오</title>
+  <link rel="stylesheet" href="slides.css">
+  <script src="slides.js" defer></script>
+</head>
+<body class="deck theme-iris">
+  <header class="top"><div class="top-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">⌁</span> 터틀 스튜디오</a>
+    <nav aria-label="차시 이동"><a href="index.html">수업 목록</a><a href="lesson-1.html" aria-current="page">1차시</a><a href="lesson-2.html">2차시</a><a href="lesson-3.html">3차시</a></nav>
+  </div></header>
+  <main class="shell deck-main">
+    <div class="deck-bar">
+      <div><a href="index.html">수업 목록</a><span aria-hidden="true">/</span><strong>1차시 · 네온 소용돌이</strong></div>
+      <button type="button" class="button subtle fullscreen" data-fullscreen hidden>전체 화면</button>
+    </div>
+    <noscript><p>모든 활동과 파이썬 예제를 아래에서 볼 수 있습니다. 화면 실습과 슬라이드 이동에는 자바스크립트가 필요합니다.</p></noscript>
+    <div class="slide-stack">
+      <article class="slide" id="slide-1" aria-labelledby="title-1">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 1 · 5분</p><h1 id="title-1" tabindex="-1">소용돌이 미리 보기</h1><p class="slide-description">거북이는 앞으로 가고 오른쪽으로 도는 일을 반복합니다. 각도를 90°와 91°로 바꿔 선의 방향을 비교해 보세요.</p></div></div>
+        <div class="slide-body">
+          <section class="demo" data-demo="spiral" aria-label="브라우저 실습"></section>
+          
+        </div>
+      </article>
+      <article class="slide" id="slide-2" aria-labelledby="title-2">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 2 · 8분</p><h1 id="title-2" tabindex="-1">거북이로 ㄱ자 그리기</h1><p class="slide-description"><code>forward(80)</code>은 바라보는 쪽으로 80만큼 이동합니다. <code>right(90)</code>은 그 자리에서 오른쪽으로 90° 돕니다. 첫 이동 거리를 바꾸면 어느 선이 길어질까요?</p></div></div>
+        <div class="slide-body split">
+          <section class="demo" data-demo="corner" aria-label="브라우저 실습"></section>
+          <section class="codebox" aria-label="파이썬 실습 코드"><div class="code-bar"><span>Python</span><button type="button" class="copy">코드 복사</button></div><pre tabindex="0" aria-label="스크롤 가능한 예제 코드"><code><span class="token-keyword">import</span> turtle <span class="token-keyword">as</span> t
+
+t.shape(<span class="token-string">&quot;turtle&quot;</span>)
+t.forward(<span class="token-number">80</span>)
+t.right(<span class="token-number">90</span>)
+t.forward(<span class="token-number">80</span>)
+t.done()</code></pre></section>
+        </div>
+      </article>
+      <article class="slide" id="slide-3" aria-labelledby="title-3">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 3 · 8분</p><h1 id="title-3" tabindex="-1">사각형에서 삼각형으로</h1><p class="slide-description">들여쓰기된 두 줄이 한 묶음으로 반복됩니다. 4번·90°와 3번·120°를 비교하세요. 3번·90°에서는 어디에서 멈출까요?</p></div></div>
+        <div class="slide-body split">
+          <section class="demo" data-demo="polygon" aria-label="브라우저 실습"></section>
+          <section class="codebox" aria-label="파이썬 실습 코드"><div class="code-bar"><span>Python</span><button type="button" class="copy">코드 복사</button></div><pre tabindex="0" aria-label="스크롤 가능한 예제 코드"><code><span class="token-keyword">import</span> turtle <span class="token-keyword">as</span> t
+
+t.shape(<span class="token-string">&quot;turtle&quot;</span>)
+<span class="token-keyword">for</span> i <span class="token-keyword">in</span> range(<span class="token-number">4</span>):
+    t.forward(<span class="token-number">80</span>)
+    t.right(<span class="token-number">90</span>)
+t.done()</code></pre></section>
+        </div>
+      </article>
+      <article class="slide" id="slide-4" aria-labelledby="title-4">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 4 · 9분</p><h1 id="title-4" tabindex="-1">원을 겹쳐 그린 꽃</h1><p class="slide-description"><code>circle(45)</code>는 반지름 45인 원을 그린 뒤 출발점으로 돌아옵니다. 원을 하나 그릴 때마다 45° 돌아 새 꽃잎을 만듭니다.</p></div></div>
+        <div class="slide-body split">
+          <section class="demo" data-demo="flower" aria-label="브라우저 실습"></section>
+          <section class="codebox" aria-label="파이썬 실습 코드"><div class="code-bar"><span>Python</span><button type="button" class="copy">코드 복사</button></div><pre tabindex="0" aria-label="스크롤 가능한 예제 코드"><code><span class="token-keyword">import</span> turtle <span class="token-keyword">as</span> t
+
+t.color(<span class="token-string">&quot;purple&quot;</span>)
+t.speed(<span class="token-number">0</span>)
+
+<span class="token-keyword">for</span> i <span class="token-keyword">in</span> range(<span class="token-number">8</span>):
+    t.circle(<span class="token-number">45</span>)
+    t.right(<span class="token-number">45</span>)
+
+t.done()</code></pre></section>
+        </div>
+      </article>
+      <article class="slide" id="slide-5" aria-labelledby="title-5">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 5 · 12분</p><h1 id="title-5" tabindex="-1">네온 소용돌이</h1><p class="slide-description"><code>i</code>가 0, 1, 2…로 커질 때 <code>i * 2</code>는 0, 2, 4…가 됩니다. 91°씩 네 번 돌면 원래 방향보다 4° 더 돌아 있습니다.</p></div></div>
+        <div class="slide-body split">
+          <section class="demo" data-demo="spiral" aria-label="브라우저 실습"></section>
+          <section class="codebox" aria-label="파이썬 실습 코드"><div class="code-bar"><span>Python</span><button type="button" class="copy">코드 복사</button></div><pre tabindex="0" aria-label="스크롤 가능한 예제 코드"><code><span class="token-keyword">import</span> turtle <span class="token-keyword">as</span> t
+
+t.shape(<span class="token-string">&quot;turtle&quot;</span>)
+t.bgcolor(<span class="token-string">&quot;black&quot;</span>)
+t.color(<span class="token-string">&quot;cyan&quot;</span>)
+t.speed(<span class="token-number">8</span>)
+
+<span class="token-keyword">for</span> i <span class="token-keyword">in</span> range(<span class="token-number">90</span>):
+    t.forward(i * <span class="token-number">2</span>)
+    t.right(<span class="token-number">91</span>)
+
+t.done()</code></pre></section>
+        </div>
+      </article>
+      <article class="slide" id="slide-6" aria-labelledby="title-6">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 6 · 8분</p><h1 id="title-6" tabindex="-1">나만의 소용돌이</h1><p class="slide-description">각도를 121°로 바꾸거나 이동 거리의 배수를 1로 줄여 보세요. 마음에 드는 모양을 찾으면 예제의 숫자와 선 색을 바꿔 다시 실행해 보세요.</p></div></div>
+        <div class="slide-body">
+          <section class="demo" data-demo="spiral" aria-label="브라우저 실습"></section>
+          
+        </div>
+      </article>
+    </div>
+    <nav class="slide-nav" aria-label="슬라이드 이동" hidden>
+      <button class="button subtle previous" type="button" data-prev>← 이전</button>
+      <div class="slide-steps"><a href="#slide-1" data-step="0" aria-label="1. 소용돌이 미리 보기">1</a><a href="#slide-2" data-step="1" aria-label="2. 거북이로 ㄱ자 그리기">2</a><a href="#slide-3" data-step="2" aria-label="3. 사각형에서 삼각형으로">3</a><a href="#slide-4" data-step="3" aria-label="4. 원을 겹쳐 그린 꽃">4</a><a href="#slide-5" data-step="4" aria-label="5. 네온 소용돌이">5</a><a href="#slide-6" data-step="5" aria-label="6. 나만의 소용돌이">6</a></div>
+      <button class="button primary next" type="button" data-next>다음 →</button>
+      <a class="button primary next-lesson" href="lesson-2.html" hidden>다음 차시 →</a>
+    </nav>
+    <div class="deck-notes"><span class="key-hint"><kbd>←</kbd> <kbd>→</kbd> 슬라이드 이동</span><span data-progress role="status"></span></div>
+  </main>
+</body>
+</html>

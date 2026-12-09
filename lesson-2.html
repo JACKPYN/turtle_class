@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2차시 · 거북이 왕복 | 터틀 스튜디오</title>
+  <link rel="stylesheet" href="slides.css">
+  <script src="slides.js" defer></script>
+</head>
+<body class="deck theme-mint">
+  <header class="top"><div class="top-inner">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">⌁</span> 터틀 스튜디오</a>
+    <nav aria-label="차시 이동"><a href="index.html">수업 목록</a><a href="lesson-1.html">1차시</a><a href="lesson-2.html" aria-current="page">2차시</a><a href="lesson-3.html">3차시</a></nav>
+  </div></header>
+  <main class="shell deck-main">
+    <div class="deck-bar">
+      <div><a href="index.html">수업 목록</a><span aria-hidden="true">/</span><strong>2차시 · 거북이 왕복</strong></div>
+      <button type="button" class="button subtle fullscreen" data-fullscreen hidden>전체 화면</button>
+    </div>
+    <noscript><p>모든 활동과 파이썬 예제를 아래에서 볼 수 있습니다. 화면 실습과 슬라이드 이동에는 자바스크립트가 필요합니다.</p></noscript>
+    <div class="slide-stack">
+      <article class="slide" id="slide-1" aria-labelledby="title-1">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 1 · 5분</p><h1 id="title-1" tabindex="-1">왕복 움직임 미리 보기</h1><p class="slide-description">거북이는 한쪽 끝에 도착할 때마다 반 바퀴 돕니다. 왕복을 실행하고 방향이 바뀌는 순간을 관찰해 보세요.</p></div></div>
+        <div class="slide-body">
+          <section class="demo" data-demo="bounce" aria-label="브라우저 실습"></section>
+          
+        </div>
+      </article>
+      <article class="slide" id="slide-2" aria-labelledby="title-2">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 2 · 8분</p><h1 id="title-2" tabindex="-1">거북이가 가는 좌표</h1><p class="slide-description">가운데는 <code>(0, 0)</code>입니다. 첫 번째 숫자 <code>x</code>는 오른쪽으로 갈수록, 두 번째 숫자 <code>y</code>는 위로 갈수록 커집니다. <code>goto(x, y)</code>는 그 좌표로 바로 이동합니다.</p></div></div>
+        <div class="slide-body split">
+          <section class="demo" data-demo="coords" aria-label="브라우저 실습"></section>
+          <section class="codebox" aria-label="파이썬 실습 코드"><div class="code-bar"><span>Python</span><button type="button" class="copy">코드 복사</button></div><pre tabindex="0" aria-label="스크롤 가능한 예제 코드"><code><span class="token-keyword">import</span> turtle <span class="token-keyword">as</span> t
+
+t.shape(<span class="token-string">&quot;turtle&quot;</span>)
+t.goto(-<span class="token-number">100</span>, <span class="token-number">0</span>)
+t.goto(<span class="token-number">100</span>, <span class="token-number">0</span>)
+t.done()</code></pre></section>
+        </div>
+      </article>
+      <article class="slide" id="slide-3" aria-labelledby="title-3">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 3 · 9분</p><h1 id="title-3" tabindex="-1">세 자리에 도장 찍기</h1><p class="slide-description"><code>stamp()</code>는 지금 자리에 거북이 모양을 남깁니다. 가운데 도장의 y 좌표를 70에서 −70으로 바꿔 어떤 배치가 되는지 확인하세요.</p></div></div>
+        <div class="slide-body split">
+          <section class="demo" data-demo="stamp" aria-label="브라우저 실습"></section>
+          <section class="codebox" aria-label="파이썬 실습 코드"><div class="code-bar"><span>Python</span><button type="button" class="copy">코드 복사</button></div><pre tabindex="0" aria-label="스크롤 가능한 예제 코드"><code><span class="token-keyword">import</span> turtle <span class="token-keyword">as</span> t
+
+t.shape(<span class="token-string">&quot;turtle&quot;</span>)
+t.color(<span class="token-string">&quot;royalblue&quot;</span>)
+t.penup()
+t.goto(-<span class="token-number">100</span>, <span class="token-number">0</span>)
+t.stamp()
+t.goto(<span class="token-number">0</span>, <span class="token-number">70</span>)
+t.stamp()
+t.goto(<span class="token-number">100</span>, <span class="token-number">0</span>)
+t.stamp()
+t.hideturtle()
+t.done()</code></pre></section>
+        </div>
+      </article>
+      <article class="slide" id="slide-4" aria-labelledby="title-4">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 4 · 10분</p><h1 id="title-4" tabindex="-1">선 없이 한 번 왕복</h1><p class="slide-description"><code>penup()</code>을 실행하면 거북이가 이동할 때 선이 남지 않습니다. 오른쪽으로 움직인 뒤 <code>right(180)</code>을 실행하면 반대 방향을 바라봅니다.</p></div></div>
+        <div class="slide-body split">
+          <section class="demo" data-demo="bounce-once" aria-label="브라우저 실습"></section>
+          <section class="codebox" aria-label="파이썬 실습 코드"><div class="code-bar"><span>Python</span><button type="button" class="copy">코드 복사</button></div><pre tabindex="0" aria-label="스크롤 가능한 예제 코드"><code><span class="token-keyword">import</span> turtle <span class="token-keyword">as</span> t
+
+t.shape(<span class="token-string">&quot;turtle&quot;</span>)
+t.penup()
+t.goto(-<span class="token-number">100</span>, <span class="token-number">0</span>)
+t.forward(<span class="token-number">200</span>)
+t.right(<span class="token-number">180</span>)
+t.forward(<span class="token-number">200</span>)
+t.done()</code></pre></section>
+        </div>
+      </article>
+      <article class="slide" id="slide-5" aria-labelledby="title-5">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 5 · 12분</p><h1 id="title-5" tabindex="-1">반복문으로 계속 왕복</h1><p class="slide-description">반복할 때마다 200만큼 이동하고 180° 돕니다. 4번 반복할 때와 3번 반복할 때 각각 어디에서 멈출지 짐작한 뒤 실행하세요.</p></div></div>
+        <div class="slide-body split">
+          <section class="demo" data-demo="bounce" aria-label="브라우저 실습"></section>
+          <section class="codebox" aria-label="파이썬 실습 코드"><div class="code-bar"><span>Python</span><button type="button" class="copy">코드 복사</button></div><pre tabindex="0" aria-label="스크롤 가능한 예제 코드"><code><span class="token-keyword">import</span> turtle <span class="token-keyword">as</span> t
+
+t.shape(<span class="token-string">&quot;turtle&quot;</span>)
+t.color(<span class="token-string">&quot;green&quot;</span>)
+t.penup()
+t.goto(-<span class="token-number">100</span>, <span class="token-number">0</span>)
+t.speed(<span class="token-number">2</span>)
+
+<span class="token-keyword">for</span> i <span class="token-keyword">in</span> range(<span class="token-number">4</span>):
+    t.forward(<span class="token-number">200</span>)
+    t.right(<span class="token-number">180</span>)
+
+t.done()</code></pre></section>
+        </div>
+      </article>
+      <article class="slide" id="slide-6" aria-labelledby="title-6">
+        <div class="slide-heading"><div><p class="lesson-meta">활동 6 · 6분</p><h1 id="title-6" tabindex="-1">대각선 왕복과 발자국</h1><p class="slide-description">출발점을 정한 뒤 <code>t.left(30)</code>을 추가하면 대각선으로 이동합니다. 반복문에서 이동 직후에 <code>t.stamp()</code>를 넣어 방향을 바꾸는 자리도 표시해 보세요.</p></div></div>
+        <div class="slide-body">
+          <section class="demo" data-demo="bounce-extra" aria-label="브라우저 실습"></section>
+          
+        </div>
+      </article>
+    </div>
+    <nav class="slide-nav" aria-label="슬라이드 이동" hidden>
+      <button class="button subtle previous" type="button" data-prev>← 이전</button>
+      <div class="slide-steps"><a href="#slide-1" data-step="0" aria-label="1. 왕복 움직임 미리 보기">1</a><a href="#slide-2" data-step="1" aria-label="2. 거북이가 가는 좌표">2</a><a href="#slide-3" data-step="2" aria-label="3. 세 자리에 도장 찍기">3</a><a href="#slide-4" data-step="3" aria-label="4. 선 없이 한 번 왕복">4</a><a href="#slide-5" data-step="4" aria-label="5. 반복문으로 계속 왕복">5</a><a href="#slide-6" data-step="5" aria-label="6. 대각선 왕복과 발자국">6</a></div>
+      <button class="button primary next" type="button" data-next>다음 →</button>
+      <a class="button primary next-lesson" href="lesson-3.html" hidden>다음 차시 →</a>
+    </nav>
+    <div class="deck-notes"><span class="key-hint"><kbd>←</kbd> <kbd>→</kbd> 슬라이드 이동</span><span data-progress role="status"></span></div>
+  </main>
+</body>
+</html>
