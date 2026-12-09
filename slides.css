@@ -89,6 +89,7 @@ h1, h2, h3, p { margin: 0; }
 .slide + .slide { margin-top: 14px; }
 .deck[data-ready] .slide { margin-top: 0; }
 .slide-heading { padding: clamp(19px, 3vw, 34px) clamp(19px, 4vw, 42px) 19px; }
+.slide-heading-with-action { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; }
 .slide h1 { font-size: clamp(1.85rem, 4.45vw, 3.35rem); line-height: 1.14; font-weight: 880; letter-spacing: -.08em; margin-top: 7px; word-break: keep-all; }
 .slide h1[tabindex="-1"]:focus { outline: none; }
 .slide-description { color: #454b61; line-height: 1.68; font-size: clamp(.95rem, 1.6vw, 1.125rem); margin-top: 11px; max-width: 950px; word-break: keep-all; }
